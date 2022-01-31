@@ -22,6 +22,12 @@ Common problems Destiny players face:
 
 ## User Stories
 
+* Alex Fosh gets home from a long day at work and while he's waiting for his food to fish cooking for dinner, he opens Quickswap and changes his loadout so that he doesn't have to worry about loading into a social space when he gets on later that night.
+
+* Sofia spent most of her free time at work looking at some new builds she decided she wanted to try that night, she opens Quickswap and begins working on a new loadout so that she can swap between them as she tries them out in an efficient manner.
+
+* Benjamin was interested at getting more into the numbers and statistics of Destiny, wanting to further optimize his armor set he opens Quickswap and uses the stat calculator to maximize his efficiency so he can have an even better performance in game.
+
 ## Brand
 
-Utilizing common Destiny aesthetics and goals, we want Quickswap to feel sleek, smart, 
+Utilizing common Destiny aesthetics and goals, we want Quickswap to feel sleek and smart while being utilitarian and offering a unique but compatible experience in conjunction with Destiny 2.
