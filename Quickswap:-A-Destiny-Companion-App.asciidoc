@@ -1,12 +1,17 @@
 # Quickswap: A Destiny Companion App
 
-Quickswap is a companion application designed to help players reduce time managing their weapons, armor, and create easy-to-use loadouts.
-Functions of the App:
+Quickswap is a companion application designed to help players reduce time managing their weapons, armor, bounties and create easy-to-apply loadouts.
 
 ## Agendas
+Common problems Destiny players face:
+*Long load times into social spaces, eating away at playtime to rearrange gear and acquire daily objectives.
+*Messy vaults, leading to long times between missions spent in orbit waiting for everyone to get ready.
+*Overwhelming Stats, Destiny has a lot of different stats, ability scores, and numbers that can be very overwhelming to the average player.
 
 ## Personas
-
+*The Expert - 
+*The Occasional Player - 
+*The Everyday - 
 ## User Stories
 
 ## Brand
