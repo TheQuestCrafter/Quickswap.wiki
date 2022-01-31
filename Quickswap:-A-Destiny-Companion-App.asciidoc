@@ -3,15 +3,25 @@
 Quickswap is a companion application designed to help players reduce time managing their weapons, armor, bounties and create easy-to-apply loadouts.
 
 ## Agendas
+
 Common problems Destiny players face:
-*Long load times into social spaces, eating away at playtime to rearrange gear and acquire daily objectives.
-*Messy vaults, leading to long times between missions spent in orbit waiting for everyone to get ready.
-*Overwhelming Stats, Destiny has a lot of different stats, ability scores, and numbers that can be very overwhelming to the average player.
+
+* Long load times into social spaces, eating away at playtime to rearrange gear and acquire daily objectives.
+
+* Messy vaults, leading to long times between missions spent in orbit waiting for everyone to get ready.
+
+* Overwhelming Stats, Destiny has a lot of different stats, ability scores, and numbers that can be very overwhelming to the average player.
 
 ## Personas
-*The Expert - 
-*The Occasional Player - 
-*The Everyday - 
+
+* **Sofia Anderson** - Sofia is a teacher by day and an avid Destiny player by night, Sofia logs into the game at least once a day, participating in raid nights with her clan, really working on improving her craft and optimizing her loadout. When she's online Sofia typically checks all of the usual spots for the latest and most up to date builds, loadouts, and community events in game.
+ 
+* **Benjamin Fox** - Benjamin is a stay-at-home dad and etsy shop owner, with his kids actively participating in extra curricular activities and shop management, he doesn't always find the time to hop on Destiny but does every so often just to kick back and relax. Since his schedule is so busy though, he often finds himself frustrated with load times and waiting to get into the actual gameplay.
+
+* **Alex Fosh** - Alex is a grocery store clerk, working long tiring hours before he gets home for the day. When he does get home, he just wants to sit down and play some games. He finds that playing Destiny is a good way to relax on the evenings and so spends a couple hours each night playing the game whether that's looking for a group for a dungeon or hopping into the crucible. 
+
 ## User Stories
 
 ## Brand
+
+Utilizing common Destiny aesthetics and goals, we want Quickswap to feel sleek, smart, 
