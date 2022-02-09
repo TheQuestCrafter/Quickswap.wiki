@@ -2,9 +2,11 @@
 
 # Removing Your Account
 
-# Creating a New Loadout
+# Creating a New Empty Loadout
 
-# Editing an Old Loadout
+# Sorting Gear
+
+# Selecting Gear
 
 # Buying Bounties
 
@@ -13,3 +15,5 @@
 # Deleting a Loadout
 
 # Checking your Stats
+
+# Editing which Gear affects Stat Calculator
