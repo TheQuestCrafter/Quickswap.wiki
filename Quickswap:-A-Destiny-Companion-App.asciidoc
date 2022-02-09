@@ -22,7 +22,7 @@ Common problems Destiny players face:
 
 * **Jennifer Salazaar** Jennifer is a college student and frequent gamer. She spends a lot of her time hanging out with friends, exploring hobbies, or playing games. She's played some Destiny but hasn't really started getting into the game until recently.
 
-## User Stories
+## Example User Stories
 
 * Alex Fosh gets home from a long day at work and while he's waiting for his food to fish cooking for dinner, he opens Quickswap and changes his loadout so that he doesn't have to worry about loading into a social space when he gets on later that night.
 
